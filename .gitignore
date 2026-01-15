@@ -1,0 +1,35 @@
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+pids/
+*.pid
+*.seed
+
+# Sequelize / database files
+db/*.sqlite
+db/*.sqlite3
+
+# Uploads (локальные файлы)
+src/uploads/*
+!src/uploads/.gitkeep
+
+# VSCode
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Build / dist
+dist/
+build/
+
+# SQL connection files from IDEs
+*.session.sql

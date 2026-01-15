@@ -1,0 +1,9 @@
+{
+  "watch": ["app.ts", "src"],
+  "ext": "ts,js,json",
+  "ignore": ["src/**/*.spec.ts", "node_modules"],
+  "exec": "node --loader ts-node/esm app.ts",
+  "execMap": {
+    "ts": "node --loader ts-node/esm"
+  }
+}
